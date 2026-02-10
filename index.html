@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Burger House</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    background:#fdfdfd;
+    color:#333;
+}
+
+/* NAVBAR */
+header{
+    background:#111;
+    padding:15px 50px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h1{
+    color:#ffcc00;
+    font-size:28px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#ffcc00;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1550547660-d9450f859349");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:#fff;
+}
+
+.hero h2{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.hero button{
+    padding:14px 30px;
+    font-size:16px;
+    border:none;
+    background:#ffcc00;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:6px;
+}
+
+.hero button:hover{
+    background:#e6b800;
+}
+
+/* SERVICES */
+.services{
+    padding:80px 50px;
+    text-align:center;
+    background:#f7f7f7;
+}
+
+.services h2{
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.services p{
+    max-width:650px;
+    margin:0 auto 40px;
+    color:#555;
+}
+
+.service-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.service{
+    background:#fff;
+    padding:35px 25px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.service:hover{
+    transform:translateY(-8px);
+}
+
+.service h3{
+    margin-bottom:10px;
+    color:#ff9900;
+}
+
+.service p{
+    color:#555;
+    font-size:15px;
+}
+
+/* CONTACT */
+.contact{
+    padding:70px 50px;
+}
+
+.contact h2{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:30px;
+}
+
+.contact form{
+    max-width:500px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+.contact button{
+    width:100%;
+    padding:12px;
+    background:#111;
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.contact button:hover{
+    background:#333;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:#ccc;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h2{
+        font-size:36px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+<nav>
+    <h1>Burger House</h1>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h2>Fast Food. Real Taste.</h2>
+        <p>Serving fresh, hot & delicious food every day</p>
+        <button>Order Now</button>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+    <h2>Our Services</h2>
+    <p>
+        We are not just a fast-food restaurant — we deliver quality,
+        speed and unforgettable taste.
+    </p>
+
+    <div class="service-box">
+        <div class="service">
+            <h3>Fresh Ingredients</h3>
+            <p>Only premium quality vegetables, meat and spices are used.</p>
+        </div>
+
+        <div class="service">
+            <h3>Fast Delivery</h3>
+            <p>Hot and fresh food delivered quickly to your doorstep.</p>
+        </div>
+
+        <div class="service">
+            <h3>Hygienic Kitchen</h3>
+            <p>Clean, safe and hygienic cooking environment.</p>
+        </div>
+
+        <div class="service">
+            <h3>Dine-In Facility</h3>
+            <p>Comfortable seating with a family-friendly atmosphere.</p>
+        </div>
+
+        <div class="service">
+            <h3>Takeaway Orders</h3>
+            <p>Quick takeaway service for busy food lovers.</p>
+        </div>
+
+        <div class="service">
+            <h3>Online Ordering</h3>
+            <p>Order online easily with multiple payment options.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Burger House | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
